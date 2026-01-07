@@ -1,0 +1,16 @@
+[build]
+  # Directory to build the project
+  publish = "dist"
+  
+  # Build command
+  command = "npm run build"
+
+[build.environment]
+  # Node version
+  NODE_VERSION = "18"
+
+[[redirects]]
+  # Redirect all routes to index.html for SPA
+  from = "/*"
+  to = "/index.html"
+  status = 200
